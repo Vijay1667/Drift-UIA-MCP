@@ -1,0 +1,15 @@
+{
+  "name": "browser-uia-mcp",
+  "version": "2.0.0",
+  "private": true,
+  "main": "index.js",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node index.js",
+    "build": "node driver.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.0",
+    "zod": "^4.6.7"
+  }
+}
