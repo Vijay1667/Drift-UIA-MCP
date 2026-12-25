@@ -69,7 +69,7 @@ class BrowserManager {
     this.kind = BROWSERS[env.BROWSER] || BROWSERS.edge;
     this.mine = env.BROWSER_ATTACH === "mine"; // your everyday window instead of the separate profile
     this.profileDir = path.resolve(env.BROWSER_PROFILE_DIR ||
-      path.join(env.LOCALAPPDATA || os.homedir(), "browser-uia-mcp", "profile"));
+      path.join(env.LOCALAPPDATA || os.homedir(), "drift-uia-mcp", "profile"));
     this.book = new RefBook();
     this.view = null;     // the last snapshot the model was shown
     this.latest = null;   // the newest page read
@@ -666,7 +666,7 @@ class BrowserManager {
       const saveShots = this.env.SAVE_SHOTS === "true";
       const dir = saveShots ? path.resolve(__dirname, this.env.SHOT_DIR || "shots") : os.tmpdir();
       fs.mkdirSync(dir, { recursive: true });
-      let name = path.basename(fileName || `browser-uia-shot-${Date.now()}-${process.pid}.png`);
+      let name = path.basename(fileName || `drift-uia-shot-${Date.now()}-${process.pid}.png`);
       if (!name.toLowerCase().endsWith(".png")) name += ".png";
       const file = path.join(dir, name);
       try {

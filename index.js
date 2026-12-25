@@ -10,7 +10,7 @@ const { log } = require("./util");
 
 const mgr = new BrowserManager();
 
-const server = new McpServer({ name: "browser-uia", version: "2.1.0" }, {
+const server = new McpServer({ name: "drift-uia", version: "2.1.0" }, {
   instructions: [
     "Drives a real browser. Lists show only what is on screen; browser_find searches the whole loaded page.",
     "Refs (like page.button.sign-in) stay valid on the same page. After an action you get only what changed.",
@@ -134,7 +134,7 @@ process.on("unhandledRejection", e => log("unhandledRejection:", (e && e.stack) 
 
 async function main() {
   await server.connect(new StdioServerTransport());
-  log("browser-uia MCP server running on stdio");
+  log("drift-uia MCP server running on stdio");
   const shutdown = async () => { try { await mgr.close(); } finally { process.exit(0); } };
   process.on("SIGINT", shutdown);
   process.on("SIGTERM", shutdown);

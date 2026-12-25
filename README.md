@@ -23,8 +23,8 @@ It does not use Playwright. It reads the browser through **Windows UI Automation
 You need Windows 10 or 11, Node.js 18+, and Edge or Chrome.
 
 ```bash
-git clone https://github.com/<your-username>/browser-uia-mcp
-cd browser-uia-mcp
+git clone https://github.com/vijay1667/drift-uia-mcp
+cd drift-uia-mcp
 npm install
 npm run build      # uses the C# compiler that ships with Windows
 ```
@@ -34,9 +34,9 @@ Add it to your MCP client. In Antigravity: C:\Users\<user>\.gemini\config OR con
 ```json
 {
   "mcpServers": {
-    "browser-uia": {
+    "drift-uia": {
       "command": "node",
-      "args": ["C:\\path\\to\\browser-uia-mcp\\index.js"],
+      "args": ["C:\\path\\to\\drift-uia-mcp\\index.js"],
       "env": {
         "CONFIRM": "risky",
         "ALLOWED_DOMAINS": ""
