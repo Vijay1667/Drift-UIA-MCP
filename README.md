@@ -2,6 +2,7 @@
 
 **Let your AI use a real browser on Windows given your sensitive data is not shared with the LLM.**
 
+https://github.com/user-attachments/assets/78442987-b72b-4b09-9880-58ec49200755
 
 > Status: Early Version.
 
