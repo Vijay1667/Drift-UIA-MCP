@@ -123,6 +123,7 @@ Set these as `env` in your MCP config.
 
 - **Server not showing in Claude Desktop?** Some Windows installs read the config from `%LOCALAPPDATA%\Packages\Claude_pzs8sxrjxfjjc\LocalCache\Roaming\Claude`.
 - **`node` not found?** Use `C:\\Program Files\\nodejs\\node.exe` as the command.
+- By default, you should have the csc.exe at `C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319` which is the C# Compiler. If it's missing download it from [here](https://learn.microsoft.com/en-us/dotnet/framework/install/guide-for-developers)
 - **Build fails after an update?** Close the AI app first, so the helper is not running.
 
 ## Contributing
